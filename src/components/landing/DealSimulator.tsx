@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Calculator, ArrowRight, Zap, TrendingUp, ShieldCheck } from "lucide-react"
+import { Calculator, ArrowRight } from "lucide-react"
 import Link from "next/link"
 
 export function DealSimulator() {
@@ -40,6 +40,7 @@ export function DealSimulator() {
               </div>
               <input
                 type="range"
+                aria-label="Average Deal Size (ARR)"
                 min="5000"
                 max="250000"
                 step="5000"
@@ -57,6 +58,7 @@ export function DealSimulator() {
               </div>
               <input
                 type="range"
+                aria-label="Active Opportunities per Month"
                 min="3"
                 max="60"
                 step="1"
@@ -74,6 +76,7 @@ export function DealSimulator() {
               </div>
               <input
                 type="range"
+                aria-label="Current Win Rate"
                 min="10"
                 max="60"
                 step="1"
